@@ -1,5 +1,5 @@
 package main.java.scheduling;
 
-public class Schedule {
-    
+public abstract class Schedule {
+    public abstract String getDescription();
 }

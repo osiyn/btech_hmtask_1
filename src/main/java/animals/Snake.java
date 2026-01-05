@@ -4,7 +4,7 @@ import main.java.scheduling.*;
 
 public class Snake extends Animal {
     public Snake(String name) {
-        super(name, "Snake", new OnceDay());
+        super(name, "Snake", new OnceDay(), new OnceWeek(), new OnceWeek());
     }
 
     @Override

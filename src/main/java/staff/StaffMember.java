@@ -7,5 +7,5 @@ public abstract class StaffMember {
     public String getName() { return name; }
     public String getPisotion() { return position; }
 
-    abstract void work();
+    public abstract void work();
 }

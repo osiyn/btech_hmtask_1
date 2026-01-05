@@ -5,7 +5,7 @@ import main.java.staff.StaffMember;
 
 public class FeedingService implements Service {
     @Override
-    public void perfomService(Animal animal, StaffMember staff) {
+    public void performService(Animal animal, StaffMember staff) {
         System.out.println(String.format("Feeding %s by %s", animal.getName(), staff.getName()));
     }
 }
